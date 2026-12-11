@@ -204,7 +204,7 @@ All main hyper-parameters are in the `CFG` dictionary (Cell 1 and the head of Ce
 
 ## 10. Contact
 
-**Sabbir Hossain Durjoy**
-Health Informatics Research Lab (HIRL), Department of CSE
+**Sabbir Hossain Durjoy**, 
+Health Informatics Research Lab (HIRL), Department of CSE ,
 Daffodil International University, Bangladesh
 Email: *[hossain15-4724@diu.edu.bd]* ·
